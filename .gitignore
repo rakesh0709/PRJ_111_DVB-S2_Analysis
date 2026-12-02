@@ -134,6 +134,7 @@ coverage.xml
 # =============================================================================
 DOCUMENTATION/RESEARCH_PAPER/build_cache/
 DOCUMENTATION/assets/
+DOCUMENTATION/Project Reports/FINAL_PROJECT_REPORT_PRJ_111.docx
 DOCUMENTATION/Project Reports/FINAL_PROJECT_REPORT_PRJ_111_PART_B_AND_C.docx
 RUN_TESTS.bat
 CODE/uploads/*
