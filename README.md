@@ -4,7 +4,7 @@
 [![Phase: Final Submission](https://img.shields.io/badge/Status-Final%20Submission%20Verified-success.svg)](#current-project-status)
 [![Track: B.Tech CSE Mini-Project](https://img.shields.io/badge/Track-B.Tech%20CSE%20Mini--Project-orange.svg)](#team-members)
 [![Tests: 304 Passing](https://img.shields.io/badge/Tests-304%2F304%20Passing-brightgreen.svg)](#verification--testing)
-[![Frontend: HTML5 / Vanilla CSS](https://img.shields.io/badge/Frontend-HTML5%20%7C%20Vanilla%20CSS%20%7C%20ES6%20SPA-E34F26?logo=html5)](05_CODE/dvbs2_analyzer/frontend/static)
+[![Frontend: HTML5 / Vanilla CSS](https://img.shields.io/badge/Frontend-HTML5%20%7C%20Vanilla%20CSS%20%7C%20ES6%20SPA-E34F26?logo=html5)](CODE/dvbs2_analyzer/frontend/static)
 [![Repository: GitHub](https://img.shields.io/badge/GitHub-PRJ__111--DVB--S2--Analysis-black?logo=github)](https://github.com/rakesh0709/PRJ_111_DVB-S2_Analysis.git)
 
 ---
@@ -112,7 +112,7 @@ BROWSER (HTML5 / VANILLA CSS / ES6 SPA DASHBOARD)
    | HTTP / REST API (PORT 8080)
    ↓
 PYTHON FULL-STACK SERVER (run_frontend.py)
-   ├── Static Web Server (05_CODE/dvbs2_analyzer/frontend/static/)
+   ├── Static Web Server (CODE/dvbs2_analyzer/frontend/static/)
    │   ├── index.html (Tabbed Workstation: Dashboard, Anomaly, Timeline, Compare, Report)
    │   ├── styles.css (Pure Vanilla CSS Dark Industrial Theme)
    │   ├── app.js (REST API Client, UI Controller, State Management)
@@ -146,40 +146,21 @@ PYTHON FULL-STACK SERVER (run_frontend.py)
 ```
 PRJ_111_DVB-S2_Analysis/
 ├── README.md                       # Main project repository documentation (this file)
-├── RUN_PROJECT.bat                 # One-click startup script (Launches backend & opens browser at port 8080)
-├── RUN_TESTS.bat                   # Full automated test verification runner (304 Python tests)
-├── 01_RAW_DATA/                    # Real collected raw datasets (kept locally & immutable)
-│   ├── 01_BBFRAME_GSE/             # DVB-S2 Baseband frame and GSE captures (.pcap)
-│   ├── 02_GSE/                     # GSE extraction sample streams (.ts)
-│   ├── 03_TS/                      # MPEG Transport Stream broadcast captures (.ts)
-│   ├── 04_RFI_AI/                  # RFI and modulation reference data archives (.zip)
-│   └── 05_REAL_DVB_S2/             # Real-world over-the-air DVB-S2 broadcast data (.ts)
-├── 02_PROCESSED_DATA/              # Cleaned intermediate streams and normalized dumps
-├── 03_FEATURE_DATA/                # Extracted feature series and PID distributions
-├── 04_AI_MODELS/                   # Serialized Isolation Forest model configurations
-├── 05_CODE/                        # Full production source code
+├── CODE/                           # Full production source code
 │   ├── dvbs2_analyzer/             # Python analytical engines, parsers, and HTTP server
 │   │   └── frontend/static/        # Pure HTML5, vanilla CSS, JavaScript SPA & vendored Chart.js
 │   ├── tests/                      # 304 Automated Python unit, streaming, fault injection, and integration tests
 │   └── run_frontend.py             # Python REST API and static server entrypoint (port 8080)
-├── 06_RESULTS/                     # Authoritative empirical experiment outputs & reports
+├── RESULTS/                        # Authoritative empirical experiment outputs & reports
 │   ├── reports/                    # Generated Markdown, HTML, JSON, TXT reports
 │   ├── timelines/                  # Full spatial window JSON timelines
 │   ├── comparisons/                # Cross-format and sub-stream comparison audits
 │   └── explanations/               # Diagnostic attribution summaries
-└── 07_DOCUMENTATION/               # Project reviews, academic papers, and master reference
-    ├── PRJ_111_Final_Project_Report.docx         # University Capstone Final Project Report (22 pages)
-    ├── PRJ_111_Final_Project_Report.pdf          # High-fidelity PDF of Final Project Report (22 pages)
-    ├── RESEARCH_PAPER/             # Research paper manuscripts, assets, and master reference
-    │   ├── PRJ_111_Research_Paper_4Pages.docx    # IEEE 4-page conference paper (zero fee)
-    │   ├── PRJ_111_Research_Paper_4Pages.pdf     # Compiled vector PDF (4 pages)
-    │   ├── PRJ_111_Research_Paper_6Pages.docx    # IEEE 6-page conference paper (standard limit)
-    │   ├── PRJ_111_Research_Paper_6Pages.pdf     # Compiled vector PDF (6 pages)
-    │   ├── PRJ_111_Research_Paper_Final.docx     # IEEE 10-page master research paper archive
-    │   ├── PRJ_111_Research_Paper_Final.pdf      # Compiled vector PDF (10 pages)
-    │   ├── PRJ_111_RESEARCH_PAPER_DRAFT.html     # Interactive standalone research paper preview
-    │   └── PRJ_111_MASTER_DOCUMENTATION_REFERENCE.md # Authoritative 42-section single source of truth
-    └── PRJ_111_Review2_Final_Documentation.docx # Comprehensive Review-2 documentation
+└── DOCUMENTATION/                  # Project reviews, final reports, slides, and IEEE paper
+    ├── IEEE_Paper.pdf              # IEEE conference research paper
+    ├── Documentation/              # Review-1/2/Final documentation, master reference & submission summary
+    ├── PPT's/                      # Review-0, Review-1, Review-2, and Review-4 slide decks
+    └── Project Reports/            # Final B.Tech Project Reports (Master & member-first editions)
 ```
 
 ---
@@ -198,16 +179,13 @@ The project maintains a strict 100% pass verification invariant:
 
 ### Prerequisites
 * Windows 10/11, Linux, or macOS
-* Python 3.12+ (virtual environment located in `05_CODE/.venv`)
+* Python 3.12+ (virtual environment located in `CODE/.venv`)
 * Modern web browser (Chrome, Edge, Firefox, Safari)
 
-### Option A: One-Click Launch (Windows)
-Double-click `RUN_PROJECT.bat` in the project root directory. This activates the virtual environment, starts the Python HTTP server on port 8080, and automatically launches your default browser to `http://127.0.0.1:8080`.
-
-### Option B: Manual Command-Line Launch
+### Option A: Launch Full-Stack Application (Port 8080)
 ```powershell
 # Navigate to code directory
-cd 05_CODE
+cd CODE
 
 # Start the full-stack server
 .\.venv\Scripts\python.exe run_frontend.py --host 127.0.0.1 --port 8080
@@ -216,11 +194,11 @@ cd 05_CODE
 # http://127.0.0.1:8080
 ```
 
-### Option C: Run Automated Test Suites
+### Option B: Run Automated Test Suites
 ```powershell
-cd 05_CODE
+cd CODE
 .\.venv\Scripts\python.exe -m unittest discover -s tests
-# Expected result: Ran 304 tests in ~74s - OK
+# Expected result: Ran 304 tests in ~69s - OK
 ```
 
 ---

@@ -1,4 +1,4 @@
-# 06_RESULTS — Experimental Results & Analysis Outputs
+# RESULTS — Experimental Results & Analysis Outputs
 
 ## Purpose
 This directory stores verified empirical evaluation outputs, analysis artifacts, spatial window timelines, cross-format comparisons, and automated diagnostic reports produced by the PRJ_111 application across authoritative DVB-S2 datasets.
@@ -8,7 +8,7 @@ This directory stores verified empirical evaluation outputs, analysis artifacts,
 ## Directory Inventory & Artifact Structure
 
 ```
-06_RESULTS/
+RESULTS/
 ├── comparisons/                # Cross-format and sub-stream comparison audits (Feature F6)
 │   ├── comparison_cross_format_ts_bbframe.json    # TS vs BBFrame comparison with semantic shield
 │   ├── comparison_ts_substreams.json              # First half vs second half temporal TS comparison

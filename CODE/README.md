@@ -1,4 +1,4 @@
-# 05_CODE — Source Code Architecture & Implementation
+# CODE — Source Code Architecture & Implementation
 
 ## Overview
 This directory contains the production codebase for **PRJ_111: Development of a Software Application for Analysis and Processing of DVB-S2 Receiver Output Stream**.
@@ -10,7 +10,7 @@ The full-stack analytical engine (Features F1 through F7), incremental streaming
 ## Directory Structure
 
 ```
-05_CODE/
+CODE/
 ├── dvbs2_analyzer/               # Core Python DVB-S2 Analysis Package
 │   ├── ingestion/                # StreamHandler, chunk_reader & content-aware format detection
 │   │   ├── stream_handler.py     # Main ingestion and format dispatcher
@@ -91,38 +91,28 @@ The full-stack analytical engine (Features F1 through F7), incremental streaming
 The application is entirely self-contained within Python standard library and dependencies, serving the SPA frontend and REST API simultaneously:
 
 ```powershell
-cd 05_CODE
+cd CODE
 .venv\Scripts\python.exe run_frontend.py --host 127.0.0.1 --port 8080
 ```
 Verified output:
 ```
 PRJ_111 Frontend Server running at http://127.0.0.1:8080
-Serving static assets from: ...\05_CODE\dvbs2_analyzer\frontend\static
+Serving static assets from: ...\CODE\dvbs2_analyzer\frontend\static
 Press Ctrl+C to stop.
 ```
 Open `http://127.0.0.1:8080` in any modern web browser.
-
-Alternatively, from the repository root, run:
-```powershell
-.\RUN_PROJECT.bat
-```
 
 ### 2. Run Complete Regression Test Suite
 Run the authoritative 304-test regression suite:
 
 ```powershell
-cd 05_CODE
+cd CODE
 .venv\Scripts\python.exe -m unittest discover -s tests
 ```
 Expected result:
 ```
-Ran 304 tests in ~74s
+Ran 304 tests in ~69s
 OK
-```
-
-Alternatively, from the repository root, run:
-```powershell
-.\RUN_TESTS.bat
 ```
 
 ### 3. Key REST API Endpoints
