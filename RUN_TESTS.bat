@@ -10,7 +10,7 @@ echo   Backend Core & Streaming (268 Tests) + Frontend Integration (33 Tests)
 echo ======================================================================
 echo.
 
-cd /d "%ROOT_DIR%05_CODE"
+cd /d "%ROOT_DIR%CODE"
 
 if exist ".venv\Scripts\python.exe" (
     set "PYTHON_EXE=.venv\Scripts\python.exe"

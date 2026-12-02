@@ -61,10 +61,10 @@ node_modules/
 out/
 .turbo/
 *.tsbuildinfo
-05_CODE/web/node_modules/
-05_CODE/web/.next/
-05_CODE/web/out/
-05_CODE/web/.turbo/
+CODE/web/node_modules/
+CODE/web/.next/
+CODE/web/out/
+CODE/web/.turbo/
 
 # Testing & Code Coverage
 .tox/
@@ -82,28 +82,21 @@ coverage.xml
 # Jupyter Notebook Checkpoints
 .ipynb_checkpoints
 
-# Processed / Feature Cache Data (Generated locally during execution)
-02_PROCESSED_DATA/*
-!02_PROCESSED_DATA/README.md
-!02_PROCESSED_DATA/.gitkeep
-
-03_FEATURE_DATA/*
-!03_FEATURE_DATA/README.md
-!03_FEATURE_DATA/.gitkeep
-
-04_AI_MODELS/*
-!04_AI_MODELS/README.md
-!04_AI_MODELS/.gitkeep
+# Local / Empty / Raw Data Directories (Keep locally, do not push to GitHub)
+01_RAW_DATA/
+02_PROCESSED_DATA/
+03_FEATURE_DATA/
+04_AI_MODELS/
 
 # 06_RESULTS are explicitly tracked analysis reports and outcomes
-!06_RESULTS/
-!06_RESULTS/**
+!RESULTS/
+!RESULTS/**
 
 # ------------------------------------------------------------------------------
 # Explicitly Tracked Documentation & Media Assets (DO NOT IGNORE)
 # ------------------------------------------------------------------------------
-!07_DOCUMENTATION/
-!07_DOCUMENTATION/*
+!DOCUMENTATION/
+!DOCUMENTATION/*
 
 # ==============================================================================
 # PRJ_111 - Large Raw DVB-S2 Dataset Files
@@ -128,9 +121,9 @@ coverage.xml
 
 # Explicitly ensure Next.js TypeScript sources and test inputs are never ignored
 !*.tsx
-!05_CODE/web/**/*.ts
-!05_CODE/web/**/*.tsx
-!05_CODE/test_inputs/corrupted_sample.ts
+!CODE/web/**/*.ts
+!CODE/web/**/*.tsx
+!CODE/test_inputs/corrupted_sample.ts
 
 # Temporary files
 *.tmp
@@ -139,9 +132,11 @@ coverage.xml
 # =============================================================================
 # Repository Reorganization Ignore Rules
 # =============================================================================
-07_DOCUMENTATION/RESEARCH_PAPER/build_cache/
-05_CODE/uploads/*
-!05_CODE/uploads/.gitkeep
+DOCUMENTATION/RESEARCH_PAPER/build_cache/
+DOCUMENTATION/assets/
+DOCUMENTATION/Project Reports/FINAL_PROJECT_REPORT_PRJ_111_PART_B_AND_C.docx
+CODE/uploads/*
+!CODE/uploads/.gitkeep
 ~$*.docx
 ~$*.pptx
 *_prompt.txt
@@ -149,7 +144,7 @@ final_audit_prompt.txt
 latest_user_prompt.txt
 
 # Central Documentation Cleanup Archive (Oct 23, 2026)
-07_DOCUMENTATION/backups_cleanup_20261023/
+DOCUMENTATION/backups_cleanup_20261023/
 
 # Local University Instructions & Guidelines (Archived locally)
 University Instructions/
